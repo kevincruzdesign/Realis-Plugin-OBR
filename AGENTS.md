@@ -13,6 +13,10 @@ An [Owlbear Rodeo](https://www.owlbear.rodeo) extension. This repo is the offici
 - `vite.config.ts` – enables CORS for `https://www.owlbear.rodeo` so OBR can embed the dev server.
 - `tsconfig.json` – TypeScript configuration (strict mode on).
 
+## Owlbear Rodeo API reference
+
+`docs/owlbear-rodeo-api-reference.md` is a condensed, build-focused summary of the Owlbear Rodeo extension platform and `@owlbear-rodeo/sdk` (manifest, all `OBR.*` API namespaces, scene/items, builders, reference types, and gotchas). Consult it before building extension features.
+
 ## Common commands
 
 - `npm run dev` – start the Vite dev server at `http://localhost:5173/`.
